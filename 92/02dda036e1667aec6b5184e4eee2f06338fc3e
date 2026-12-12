@@ -1,0 +1,14 @@
+.github/workflows/ci.yml
+  h_f59d9e9062174a 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9202dda036e1667aec6b5184e4eee2f06338fc3e",
+  "prompts": {},
+  "humans": {
+    "h_f59d9e9062174a": {
+      "author": "coreylane <corey@garbanzomedia.com>"
+    }
+  }
+}
