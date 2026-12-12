@@ -1,0 +1,43 @@
+oncall-light.swift
+  s_ef64d5937dc35d::t_de055b5b898588 1-454
+  s_ef64d5937dc35d::t_59a2c840ec3a66 455
+README.md
+  s_ef64d5937dc35d::t_5ab72142f6237b 1-41,50-99,101-122,127,129
+  s_ef64d5937dc35d::t_d85683b53b988c 133-135
+  s_ef64d5937dc35d::t_192ce28041787b 100
+  s_519c4acd49f582::t_3fb5fb70d73b6e 42-49
+  s_ef64d5937dc35d::t_ba473aa4c10bd1 123-126
+  s_ef64d5937dc35d::t_ce9b96d7a014f9 128
+  s_ef64d5937dc35d::t_6b46c460e29c74 130-132
+LICENSE
+  s_ef64d5937dc35d::t_4c87b315887c82 1-21
+.gitignore
+  s_ef64d5937dc35d::t_f2b6cd4d9546b2 1-4
+install.sh
+  s_ef64d5937dc35d::t_de055b5b898588 1-31
+  s_ef64d5937dc35d::t_11d41a33ec76e9 32-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "87109df69a791fb15ebcaa2d4c4ff06fe053e760",
+  "prompts": {},
+  "sessions": {
+    "s_519c4acd49f582": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d3e78469-542b-48cb-91ed-e5d70d2a31cf",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "coreylane <corey@garbanzomedia.com>"
+    },
+    "s_ef64d5937dc35d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3032f258-f818-4382-bd4b-1e89fae532e4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "coreylane <corey@garbanzomedia.com>"
+    }
+  }
+}
