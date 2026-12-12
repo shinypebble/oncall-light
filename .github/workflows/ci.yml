@@ -9,6 +9,6 @@ jobs:
   ci:
     runs-on: macos-15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Run CI checks
         run: ./scripts/ci.sh
