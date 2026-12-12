@@ -1,0 +1,4 @@
+# Binary built by: swiftc -O oncall-light.swift -o oncall-light
+/oncall-light
+*.iconset/
+.DS_Store
